@@ -98,3 +98,71 @@ ul {
   text-align: center;
   flex-shrink: 0;
 }
+.btn {
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-light);
+  padding: 8px 35px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--blue);
+  border: none;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 2px solid var(--text-light);
+  padding: 6px 33px;
+}
+
+/* ---------- Info section ---------- */
+.info {
+  padding: 48px 20px 120px;
+  text-align: center;
+}
+
+.info h2 {
+  font-size: 36px;
+  font-weight: 900;
+  color: #1f2937;
+  margin-bottom: 48px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+}
+
+.card {
+  width: 170px;
+}
+
+.card-img {
+  width: 168px;
+  height: 168px;
+  border: 4px solid var(--blue);
+  border-radius: 12px;
+  margin: 0 auto 8px;
+}
+
+.card p {
+  font-size: 18px;
+  color: var(--gray-500);
+  line-height: 1.2;
+}
+
+/* ---------- Quote ---------- */
+.quote {
+  background-color: var(--gray-100);
+  padding: 120px 20px;
+}
+
+.quote blockquote {
+  max-width: 800px;
+  margin: 0 auto;
+}
