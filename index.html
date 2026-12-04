@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Landing Page</title>
+  <title>My Landing Page</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300&display=swap" rel="stylesheet">
@@ -13,64 +13,81 @@
 
   <div class="hero">
     <header class="header">
-      <div class="logo">Header Logo</div>
-      <ul class="nav">
-        <li><a href="#">header link one</a></li>
-        <li><a href="#">header link two</a></li>
-        <li><a href="#">header link three</a></li>
-      </ul>
+      <a href="#" class="logo">Recipes</a>
+      <nav>
+        <ul class="nav">
+          <li><a href="#about">About</a></li>
+          <li><a href="#quote">Reviews</a></li>
+          <li><a href="#signup">Contact</a></li>
+        </ul>
+      </nav>
     </header>
 
     <section class="hero-content">
       <div class="hero-text">
-        <h1>This website is awesome</h1>
-        <p>This website has some subtext that goes here under the main title. It’s a smaller font and the color is lower contrast</p>
-        <button class="btn btn-primary" type="button">Sign up</button>
+        <h1>Enojoy our recipes!</h1>
+        <p>Get all the recipes you want with just a click of a button! Sign up Now!</p>
+        <a href="#signup" class="btn btn-primary">Sign up</a>
       </div>
-      <div class="hero-image">this is a placeholder for an image</div>
+
+      <!-- PUT YOUR HERO IMAGE HERE: change the src and alt -->
+      <div class="hero-image">
+        <img src="Photos/images.jpg" alt="Chocolate">
+      </div>
     </section>
   </div>
-  <section class="info">
-    <h2>Some random information.</h2>
+
+  <!-- INFORMATION -->
+  <section class="info" id="about">
+    <h2>Star Recipes</h2>
     <div class="cards">
-      <div class="card">
-        <div class="card-img"></div>
-        <p>this is some subtext under an illustration or image</p>
-      </div>
-      <div class="card">
-        <div class="card-img"></div>
-        <p>this is some subtext under an illustration or image</p>
-      </div>
-      <div class="card">
-        <div class="card-img"></div>
-        <p>this is some subtext under an illustration or image</p>
-      </div>
-      <div class="card">
-        <div class="card-img"></div>
-        <p>this is some subtext under an illustration or image</p>
-      </div>
+
+      <!-- PUT YOUR IMAGES HERE: change each src and alt -->
+      <figure class="card">
+        <div class="card-img"><img src="Photos/peanut-butter-bars.jpg" alt="Peanut Butter bars"></div>
+        <figcaption>Short caption for the first image</figcaption>
+      </figure>
+
+      <figure class="card">
+        <div class="card-img"><img src="Photos/Skillet-French-Onion-Smothered-Chicken.jpg" alt="Skillet French Onion Smothered Chicken"></div>
+        <figcaption>Short caption for the second image</figcaption>
+      </figure>
+
+      <figure class="card">
+        <div class="card-img"><img src="Photos/super-easy-egg.jpg" alt="Easy Egg Omellete"></div>
+        <figcaption>Short caption for the third image</figcaption>
+      </figure>
+
+      <figure class="card">
+        <div class="card-img"><img src="Photos/worlds-best-lasagna.jpg" alt="World's Best Lasagna"></div>
+        <figcaption>Short caption for the fourth image</figcaption>
+      </figure>
+
     </div>
   </section>
 
-  <section class="quote">
+  <!-- QUOTE -->
+  <section class="quote" id="quote">
     <blockquote>
-      <p>This is an inspiring quote, or a testimonial from a customer. Maybe it’s just filling up space, or maybe people will actually read it. Who knows? All I know is that it looks nice.</p>
-      <cite>-Thor, God of Thunder</cite>
+      <p>Put a customer review or an inspiring quote here. Keep it short so people actually read it.</p>
+      <cite>- Person Name, Their Title</cite>
     </blockquote>
   </section>
 
-  <section class="cta-wrapper">
+  <!-- CALL TO ACTION -->
+  <section class="cta-wrapper" id="signup">
     <div class="cta">
       <div class="cta-text">
-        <h3>Call to action! It’s time!</h3>
-        <p>Sign up for our product by clicking that button right over there!</p>
+        <h3>Ready to get started?</h3>
+        <p>Get these recipes by clicking the button.</p>
       </div>
-      <button class="btn btn-outline" type="button">Sign up</button>
+      <a href="#" class="btn btn-outline">Sign up</a>
     </div>
   </section>
 
   <footer class="footer">
-    <p>Copyright &copy; The Odin Project 2021</p>
+    <p>Copyright &copy; 2026 Your Name</p>
   </footer>
+
 </body>
 </html>
