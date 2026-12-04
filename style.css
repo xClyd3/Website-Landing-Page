@@ -28,3 +28,73 @@ a {
 ul {
   list-style: none;
 }
+
+/*-----------------HERO----------------------------*/
+.hero {
+  background-color: var(--dark);
+  color: var(--text-light);
+  padding-bottom: 133px;
+}
+
+.header {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 16px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #f9faf8;
+}
+
+.nav {
+  display: flex;
+  gap: 24px;
+  font-size: 18px;
+  color: var(--text-muted);
+}
+
+.hero-content {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding-top: 82px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 480px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  font-weight: 900;
+  color: #f9faf8;
+  line-height: 1.15;
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.hero-image {
+  width: 522px;
+  height: 237px;
+  background-color: var(--gray-500);
+  color: var(--text-muted);
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-shrink: 0;
+}
