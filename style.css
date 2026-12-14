@@ -33,7 +33,7 @@ img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover; /* images fill their box without stretching */
+  object-fit: cover; 
 }
 
 /* ---------- Hero ---------- */
@@ -99,7 +99,6 @@ img {
   margin-bottom: 24px;
 }
 
-/* Hero image box: swap the image in index.html, size is set here */
 .hero-image {
   width: 480px;
   height: 320px;
